@@ -1,33 +1,30 @@
-# Hi, I'm Yashwanth 👋
+# Hi, I'm Yashwanth
 
-M.Sc. Web Engineering student at TU Chemnitz, Germany. I build full-stack web
-applications in TypeScript and React — deployed, documented, and public.
+M.Sc. Web Engineering student at TU Chemnitz. I build web apps from the database to the interface and put them online so people can try them.
 
-## 🛠️ Stack
+I use AI coding tools every day. I plan the task, read every change and test it before it goes in.
 
-**Frontend:** TypeScript · React · Next.js (App Router) · Tailwind CSS
-**Backend:** Node.js · REST APIs · PostgreSQL · Prisma
-**Currently learning:** Angular · Jest & React Testing Library · German (B1 🇩🇪)
+Open to Werkstudent and internship roles in Germany. Available now, 20 h/week, happy to relocate.
 
-## 🚀 Projects
+## Projects
 
-### [Job Application Tracker](https://github.com/Yashwanth2424/job-tracker) · [Live Demo](https://job-tracker-puce-eight-95.vercel.app/)
-Full-stack app built entirely in TypeScript — type-safe API routes, JWT auth,
-7-state workflow with automated status history, real-time analytics dashboard.
-`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Zod`
+**[MockMentor](https://github.com/Yashwanth2424/mockmentor)** · [Live demo](https://mockmentor-flame.vercel.app)  
+Booking app for mock interviews with student, mentor and admin roles. Two people can never book the same slot, because the database blocks it, and a test proves it. Also has an AI practice mode, CI on every pull request and a Docker setup.  
+JavaScript, Next.js, React, PostgreSQL, Prisma, GitHub Actions, Docker
 
-### [MockMentor](https://github.com/Yashwanth2424/mockmentor) · [Live Demo](https://mockmentor-flame.vercel.app/)
-Interview booking platform with role-based access for three user types,
-JWT auth with HTTP-only cookies, real-time slot-conflict detection, rate limiting.
-`Next.js` `React` `PostgreSQL` `Prisma` `SWR`
+**[Open Data Road Accidents](https://github.com/Yashwanth2424/open-data-road-accidents)** · [Live demo](https://open-data-road-accidents.onrender.com)  
+About 1.5 million accident records from three official German sources in one database, with an API, a map and charts. The free hosting needs up to a minute to wake up.  
+Node.js, Express, PostgreSQL, Leaflet, Chart.js
 
-### [Open Data Road Accidents Platform](https://github.com/Yashwanth2424/open-data-road-accidents)
-ETL pipeline transforming German open road-accident data into a structured
-PostgreSQL database, with a REST API and interactive dashboard. (M.Sc. coursework)
-`Node.js` `Express` `PostgreSQL` `ETL`
+**[Job Tracker](https://github.com/Yashwanth2424/job-tracker)** · [Live demo](https://job-tracker-puce-eight-95.vercel.app)  
+The app I use for my own applications: status history, notes, search and a simple overview.  
+TypeScript, Next.js, Tailwind CSS, PostgreSQL, Prisma
 
-## 📫 Contact
+**[Device Booking API](https://github.com/Yashwanth2424/device-booking-api)** · [Project page](https://yashwanth2424.github.io/device-booking-api/)  
+Small REST API for booking test devices, with 6 tests.  
+Python, FastAPI, SQLAlchemy, pytest
 
-📧 thalka.yashwanth.dev@gmail.com · [LinkedIn](https://linkedin.com/in/thalka-yashwanth) · [Portfolio](https://yashwanth2424.github.io/My-Portfolio/)
+## Contact
 
-💼 Open to Werkstudent roles in frontend / full-stack development (Germany)
+thalka.yashwanth.dev@gmail.com · [LinkedIn](https://www.linkedin.com/in/thalka-yashwanth) · [Portfolio](https://yashwanth2424.github.io/My-Portfolio/)  
+Languages: English (B2), German (B1), Telugu, Hindi
