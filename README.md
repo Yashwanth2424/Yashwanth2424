@@ -27,4 +27,4 @@ Python, FastAPI, SQLAlchemy, pytest
 ## Contact
 
 thalka.yashwanth.dev@gmail.com · [LinkedIn](https://www.linkedin.com/in/thalka-yashwanth) · [Portfolio](https://yashwanth2424.github.io/My-Portfolio/)  
-Languages: English (B2), German (B1), Telugu, Hindi
+Languages: English (fluent), German (B1), Telugu, Hindi
