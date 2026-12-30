@@ -12,6 +12,10 @@ Open to Werkstudent and internship roles in Germany. Available now, 20 h/week, h
 Booking app for mock interviews with student, mentor and admin roles. Two people can never book the same slot, because the database blocks it, and a test proves it. Also has an AI practice mode, CI on every pull request and a Docker setup.  
 JavaScript, Next.js, React, PostgreSQL, Prisma, GitHub Actions, Docker
 
+**[Predikt](https://github.com/Yashwanth2424/predikt)** · [Play it](https://yashwanth2424.github.io/predikt/)  
+Online card game for 3 to 6 players in live rooms. The server checks every move and shows each player only their own cards. You can also play alone against the computer, even without internet. 81 tests run on every change.  
+TypeScript, React, Cloudflare Workers, WebSockets, Vitest, GitHub Actions
+
 **[Open Data Road Accidents](https://github.com/Yashwanth2424/open-data-road-accidents)** · [Live demo](https://open-data-road-accidents.onrender.com)  
 About 1.5 million accident records from three official German sources in one database, with an API, a map and charts. The free hosting needs up to a minute to wake up.  
 Node.js, Express, PostgreSQL, Leaflet, Chart.js
